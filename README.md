@@ -1,4 +1,8 @@
-<img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:000000,100:a371f7&text=Shahab%20Alam&fontSize=60&fontColor=FFFFFF&animation=fadeIn&fontAlignY=40&desc=AI-Native%20Full%20Stack%20Developer%20%7C%20Generative%20AI%2C%20LLMs%20%26%20Cloud%20Solutions%20%7C%20OpenAI%20API%20%E2%80%A2%20LangChain%20%E2%80%A2%20React%20%E2%80%A2%20AWS%20%E2%80%A2%20CI%2FCD%20%7C%20Transforming%20Ideas%20into%20Products&descSize=22&descColor=FFFFFF&descAlignY=65" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=gradient&customColorList=6,11,20,29&text=Shahab%20Alam&fontSize=48&fontColor=fff&animation=twinkling&fontAlignY=35&textBg=false"/>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=4000&pause=1000&color=00FF41&center=true&vCenter=true&width=650&lines=Learn.%20Build.%20Fail.%20Improve.%20Repeat." alt="Typing introduction" />
+</p>
 
 <p align="center">
   <a href="https://komarev.com/ghpvc/?username=shahab-011">
